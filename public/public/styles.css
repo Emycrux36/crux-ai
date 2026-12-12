@@ -1,0 +1,116 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 850px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 25px;
+  background: #121b30;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #34415c;
+  padding-bottom: 20px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  background: #7957ff;
+  border-radius: 15px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 0;
+  letter-spacing: 3px;
+}
+
+header p {
+  color: #aab5cc;
+  margin: 5px 0;
+}
+
+main {
+  padding-top: 45px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+main p {
+  color: #b7c2d8;
+}
+
+#messages {
+  min-height: 250px;
+  padding: 20px 0;
+}
+
+.message {
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 14px;
+  max-width: 85%;
+  line-height: 1.5;
+}
+
+.bot {
+  background: #263550;
+}
+
+.user {
+  background: #7957ff;
+  margin-left: auto;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #43516d;
+  background: #0b1020;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  border: none;
+  padding: 15px 22px;
+  border-radius: 12px;
+  background: #7957ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  color: #8794ac;
+  font-size: 13px;
+}
